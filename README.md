@@ -1,16 +1,19 @@
-# BruteForcePasswd_Medusa-Kali
+# 🌐 BruteForcePasswd_Medusa-Kali
 
-## Decisão de infraestrutura
+```
+> O repositório está em desenvolvimento e deve ser terminado em breve.
+```
+## 📄 Decisão de infraestrutura
 
 O laboratório será desenvolvido em um notebook com 8 GB de RAM e armazenamento SSD limitado. Por isso, foi escolhida uma instalação mínima do Kali Linux com ambiente gráfico XFCE, priorizando a economia de recursos e a viabilidade do ambiente educacional.
 
-## Sobre o projeto
+## 📕 Sobre o projeto
 
 Este projeto foi desenvolvido como parte de um desafio prático de cibersegurança, com o objetivo de estudar mecanismos de autenticação, compreender o funcionamento de ataques de força bruta e identificar medidas de proteção contra tentativas indevidas de acesso.
 
 A proposta utiliza o Kali Linux como ambiente de estudo e a ferramenta Medusa como referência para compreender auditorias de autenticação em diferentes serviços.
 
-## Objetivos
+## 📍 Principais objetivos do repositório
 
 - Compreender o conceito de força bruta e seus riscos.
 - Conhecer a finalidade da ferramenta Medusa.
